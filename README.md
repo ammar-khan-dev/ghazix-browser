@@ -1,7 +1,6 @@
 # GhaziX Browser
 
-https://github.com/user-attachments/assets/68746971-8a60-4119-bd26-9bef689e3401
-
+https://github.com/user-attachments/assets/23ea6bd6-6844-406e-b703-4983e4483220
 
 **Your Privacy. Your Power.**
 
