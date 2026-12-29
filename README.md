@@ -1,6 +1,7 @@
 # GhaziX Browser
 
-> Demo video: assets/demo.mp4
+https://github.com/user-attachments/assets/68746971-8a60-4119-bd26-9bef689e3401
+
 
 **Your Privacy. Your Power.**
 
