@@ -1,0 +1,55 @@
+#HTTP headers|HTTP headers
+Request   /   GET /books HTTP/1.1|A client asks to retrieve the book list. POST would submit data for processing.|Client kitabon ki list mangta hai. POST se data kaam ke liye bhejte hain.
+Request   /   Host: library.example|This field identifies the destination host. The path selects a resource there.|Yeh host ka naam hai. Path us par resource chunta hai.
+Request   /   Cookie: theme=dark|The browser can send stored preferences with a matching request. This example is invented.|Browser milti request mein pasand bhej sakta hai. Yeh sirf misaal hai.
+Response   /   HTTP/1.1 200 OK|The server answers. 200 means success, 404 means missing, and 500 means an internal failure.|Server jawab deta hai. 200 kamyabi, 404 nahi mila aur 500 andar ka masla hai.
+Response   /   Content-Type: text/html|The body contains HTML. A JSON reply would normally say application/json.|Body mein HTML hai. JSON ke liye aam tor par application/json hota hai.
+Response   /   Cache-Control: no-store|Caches should not store this response. This does not delete earlier copies.|Cache ko yeh jawab nahi rakhna chahiye. Purani copies khud nahi mittin.
+Response   /   Content-Security-Policy: script-src 'self'|This policy restricts script sources to the page origin. Other types need their own rules.|Script sirf page ke apne origin se chale. Doosri qisam ke liye alag usool hain.
+Response   /   Set-Cookie: theme=dark; Secure|The reply asks the browser to remember a value. Compare it with the outgoing Cookie field.|Jawab browser se value rakhne ko kehta hai. Request ka Cookie field bhi dekhein.
+#Network traffic|Network ka safar
+Browser>Router|The browser needs an address for books.example. The query leaves through the router.|Browser ko books.example ka pata chahiye. Sawal router se guzarta hai.
+Router>DNS|The router forwards the question to a DNS resolver.|Router sawal DNS resolver tak le jata hai.
+DNS>Router|The resolver returns the fictional address 192.0.2.8.|Resolver misaali pata 192.0.2.8 deta hai.
+Router>Browser|The browser now knows where to connect.|Ab browser ko manzil ka pata hai.
+Browser>Router|After connection setup, a request for the book list travels in packets.|Rabta banne par list ki request packets mein jati hai.
+Router>Server|The router forwards traffic toward the server. Other hops are omitted.|Router data server ki taraf bhejta hai. Darmiyani qadam nahi dikhaye.
+Server>Router|Response packets carry the list back. Real routes can differ.|Jawab ke packets list wapas late hain. Asal raastay alag ho sakte hain.
+Router>Browser|The browser receives the response and displays the list.|Browser jawab le kar list dikhata hai.
+#DNS resolution|DNS ka safar
+Browser>Resolver|The browser asks a recursive resolver for atlas.example. Assume an empty cache.|Browser atlas.example ka pata resolver se poochta hai. Cache khaali samjhein.
+Resolver>Root|A root server points toward the fictional .example top-level domain servers.|Root server misaali .example TLD ke servers ka raasta batata hai.
+Resolver>TLD|The TLD server gives a referral to the name servers responsible for this zone.|TLD server zone ke zimmedar name servers ka pata deta hai.
+Resolver>Authority|An authoritative server supplies the address record 192.0.2.18 and TTL 300.|Asal zone server IP 192.0.2.18 aur TTL 300 deta hai.
+Authority>Resolver|The resolver can cache this result for up to 300 seconds in this example.|Resolver yeh jawab 300 second tak yaad rakh sakta hai.
+Resolver>Browser|The browser receives an IP address. A later lookup can use an unexpired cached answer.|Browser ko IP milta hai. Agli dafa muddat baqi ho to purana jawab kaam aa sakta hai.
+#HTTPS handshake|HTTPS rabta
+Client>Server|The browser starts a TLS handshake and offers supported options.|Browser TLS handshake shuru kar ke apni sahulaten batata hai.
+Server>Client|The server selects parameters and sends its certificate and proof in this simplified full handshake.|Server intikhab karta hai aur is misaal mein sanad aur saboot bhejta hai.
+Client>Trust checks|The client checks the host name, dates, trust chain and proof. A failure should stop the connection.|Client naam, tareekh, bharosay ki chain aur saboot dekhta hai. Ghalti ho to rabta rok dein.
+Client>Server|Both sides finish establishing protected traffic keys. No keys are calculated here.|Dono taraf mehfooz rabtay ki keys tay hoti hain. Yahan koi asal key nahi banti.
+Server>Client|Encrypted application data travels across the connection. Encryption cannot promise honest content.|Data mehfooz rabtay se aata hai. Is se site ki imaandari sabit nahi hoti.
+#Cookie workshop|Cookie ki samajh
+Session   /   cart=blue|Without an expiry this is a session cookie. Session restoration can bring it back.|Expiry ke baghair yeh session cookie hai. Session restore par wapas aa sakti hai.
+Persistent   /   Max-Age=600|This cookie can survive restarts for up to ten minutes unless removed sooner.|Yeh restart ke baad bhi das minute tak reh sakti hai agar pehle na hate.
+First party   /   shop.example|The top page and the cart resource belong to the same site.|Upar wala page aur cart aik hi site ke hain.
+Third party   /   video.example|A different site embedded in the shop may face storage restrictions.|Dukaan mein lagi doosri site ka storage mehdood ho sakta hai.
+Secure|The browser limits sending to secure channels, with special localhost handling.|Browser aam tor par sirf mehfooz rabtay par bhejta hai. Localhost ka alag usool hai.
+HttpOnly|Page scripts cannot read this cookie directly. Eligible requests may still carry it.|Script seedha nahi parh sakta magar munasib request ke sath cookie ja sakti hai.
+SameSite=Strict|Cross-site requests normally omit this cookie. Lax permits some top-level visits. None requires Secure in modern browsers.|Strict mein doosri site se cookie nahi jati. Lax kuch visits par ijazat deta hai. None ke sath Secure chahiye.
+#Privacy exposure|Privacy ka jaiza
+Screen|A site can adapt to a viewport. Compare exact size with a coarse range.|Page screen ke mutabiq badal sakta hai. Poora size aur aam andaza milayein.
+Language|A language preference helps select text. A regional tag adds detail.|Zaban matn chunne mein madad deti hai. Ilaqay ka code mazeed batata hai.
+Time zone|A time zone helps format a clock but can suggest a region.|Time zone ghari set karta hai magar ilaqay ka andaza bhi deta hai.
+Platform|General platform hints can help choose a download. Detailed versions disclose more.|Platform se download chun sakte hain. Poora version zyada batata hai.
+Location permission|A grant may expose a location. Denial limits access through that permission.|Ijazat se jagah mil sakti hai. Inkar se is raastay par rok lagti hai.
+#Phishing awareness|Dhoka pehchanein
+#Password security|Password ki hifazat
+Length|Longer unpredictable choices help. Simply repeating one character remains predictable.|Lamba aur ghair mutawaqqa raaz behtar hai. Aik harf dohrana asaan andaza hai.
+Reuse|Sharing a secret across sites means one disclosure affects several accounts.|Aik raaz kai sites par ho to aik jagah se nikal kar sab ko nuqsan ho sakta hai.
+Manager|A trusted manager helps keep distinct logins. Protect its master and backups.|Manager alag login rakhta hai. Master aur backup ki hifazat karein.
+MFA|Use a second factor of a different kind. Two passwords are still the same factor type.|Doosri qisam ka saboot lein. Do passwords aik hi qisam hain.
+Generator|Use a secure local generator for unique, unpredictable passwords. Never reuse a classroom sample.|Har jagah naya raaz secure generator se banayein. Class ki misaal kabhi na rakhein.
+Mistakes|Avoid personal dates and obvious sequences. Strength estimates are guidance only.|Apni tareekh aur seedhi tarteeb se bachein. Score sirf andaza hai.
+#Digital forensics|Digital saboot
+#Security logs|Security log ka jaiza

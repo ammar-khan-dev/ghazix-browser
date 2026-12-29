@@ -1,0 +1,82 @@
+QWidget {background:#080808;color:white;font: 14px "Segoe UI"}
+QPushButton {background:transparent;border:none;border-radius:9px;padding:8px}
+QPushButton:hover {background:#292929}
+QPushButton:pressed, QPushButton#home {background:#44090b;border:1px solid #801010}
+QPushButton:disabled {color:#999}
+QLineEdit {background:#202022;border:1px solid #545454;border-radius:18px;padding:7px 18px;selection-background-color:#800000}
+QLineEdit:focus {border-color:#ff202d}
+QTabBar::tab {background:black;border-right:1px solid #272727;padding:9px 12px;min-width:130px;max-width:210px}
+QTabBar::tab:selected {background:#151515;border-top:3px solid red;border-top-left-radius:10px;border-top-right-radius:10px}
+QTabBar::tab:hover {background:#202020}
+QTabWidget#security::pane {border-left:1px solid #651219;background:#101010}
+#security QTabBar::tab {min-width:70px;padding:14px 9px}
+#security QTabBar::tab:selected {border-top:0;border-bottom:3px solid red}
+#security QWidget {background:#101010}
+#security QPushButton:disabled {text-align:left;border:1px solid #333;padding:12px}
+#security QLabel {padding:4px}
+QProgressBar {border:none;background:#171717}
+QProgressBar::chunk {background:red}
+QScrollBar:vertical {background:#101010;width:9px}
+QScrollBar::handle:vertical {background:#800000;border-radius:4px;min-height:25px}
+QDialog QTabWidget::pane {border:1px solid #343434}
+QDialog,QMenu,QTreeWidget,QComboBox,QSpinBox {background:#101010;color:white}
+QDialog QPushButton,QComboBox,QSpinBox {border:1px solid #393939;background:#191919;padding:8px;border-radius:7px}
+QDialog QPushButton:hover,QMenu::item:selected,QTreeWidget::item:selected {background:#4c0a10;color:white}
+QDialog QPushButton:disabled {color:#777}
+QTreeWidget{border:1px solid #292929;outline:0}
+QTreeWidget::item,QMenu::item,QHeaderView::section {padding:7px}
+QHeaderView::section{background:#242424;border:none;color:#ddd}
+QDialog QCheckBox {spacing:10px;padding:6px}
+QDialog QCheckBox::indicator{width:17px;height:17px;background:#333;border:1px solid #666;border-radius:5px}
+QDialog QCheckBox::indicator:checked{background:#ff202d;border:1px solid #ff6666}
+QToolTip {color:white;background:#222;border:1px solid #444}
+#options QListWidget {border:0;background:#0c0c0e;outline:0}
+#options QListWidget::item {padding:11px 5px;border-radius:8px;color:#ceccd1}
+#options QListWidget::item:selected {background:#441016;color:white;border-left:3px solid #ff202d}
+#options QListWidget::item:hover {background:#291316}
+#card {background:#151517;border:1px solid #323236;border-radius:16px}
+#card QLabel,#card QCheckBox {background:transparent}
+#card QCheckBox:focus {border:1px solid #ff202d;border-radius:6px}
+#options QPushButton:hover {background:#57101a}
+#options QComboBox QAbstractItemView {background:#151515;color:white;selection-background-color:#800000}
+#security QScrollArea {border:none}
+QScrollBar:vertical {width:6px;background:#0d0d0e}
+QScrollBar:horizontal {height:6px;background:#0d0d0e}
+QScrollBar::handle {background:#563037;border-radius:3px;min-height:22px;min-width:22px}
+QScrollBar::add-line,QScrollBar::sub-line {width:0;height:0}
+QComboBox {padding:8px 14px;min-height:20px}
+QComboBox:focus,QPushButton:focus {border:1px solid #fa3649}
+QPushButton#primary {background:#c81126;color:white;font-weight:600;padding:10px 26px;border:0}
+QPushButton#primary:hover {background:#ef203b}
+#vault QListWidget,QPlainTextEdit {background:#101012;border:1px solid #2a2729;border-radius:12px;padding:7px}
+#vault QListWidget::item {padding:12px 7px;border-radius:7px}
+#vault QListWidget::item:selected {color:white;background:#510c18;border-left:3px solid #ff3148}
+#vault QLineEdit {border-radius:9px}
+#assistant QPushButton {padding:6px;background:#231820;border:1px solid #452732;border-radius:7px}
+#assistant QPushButton:hover {background:#63112a}
+#assistant QPushButton#primary {background:#c91537;color:white}
+#assistant QPushButton:disabled {color:#8c8389;background:#161519;border:none;padding:6px}
+#assistant QComboBox {padding:5px;min-width:50px}
+#assistant QPlainTextEdit {border:1px solid #62303f;background:#19191e;border-radius:11px}
+#assistant QScrollArea {border:none}
+
+QDialog#station { background:#0e0e14; color:#ededf2; }
+#station QPushButton { padding:7px 12px; background:#211921; border:1px solid #48303a; border-radius:7px; }
+#station QPushButton:hover, #station QPushButton:focus { background:#48202b; border-color:#fe5369; }
+#station QTreeWidget, #station QListWidget { background:#15151e; border:1px solid #302d38; border-radius:9px; padding:6px; }
+#station QTreeWidget::item, #station QListWidget::item { padding:6px; }
+#station QTreeWidget::item:selected, #station QListWidget::item:selected { background:#562330; color:white; }
+#station QLineEdit, #station QComboBox, #station QSpinBox { padding:6px; min-height:20px; }
+QSplitter::handle { background:#512330; width:5px; }
+
+QDialog#station QLabel {background:transparent;}
+QDialog#station QPushButton:disabled, #options QPushButton:disabled {color:#928993;background:#201e23;}
+QDialog#station QComboBox QAbstractItemView, #options QComboBox QAbstractItemView {
+ background:#18161d;color:#eeeeef;selection-background-color:#662536;outline:0;
+}
+#options QScrollBar:vertical, #station QScrollBar:vertical {width:11px;background:#151418;}
+#options QScrollBar::handle:vertical, #station QScrollBar::handle:vertical {
+ background:#62414b;min-height:28px;border-radius:5px;
+}
+#options QScrollBar::handle:vertical:hover, #station QScrollBar::handle:vertical:hover {background:#b94053;}
+#options QLineEdit:focus, #options QComboBox:focus {border:1px solid #ea4b63;}

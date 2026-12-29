@@ -1,0 +1,23 @@
+#campus, #campus QWidget {background:#0b0b10;color:#f5f4f8;font:14px "Segoe UI"}
+#campus QLabel {background:transparent}
+#campus #title {font-size:30px;font-weight:700}
+#campus #heading {font-size:19px;font-weight:600}
+#campus #metric {font-size:28px;font-weight:700}
+#campus #muted {color:#b3b1be}
+#campus #tag {color:#ff6274;font-weight:600}
+#campus QFrame#tile {background:#17171e;border:1px solid #303039;border-radius:15px}
+#campus QFrame#hero {background:qlineargradient(x1:0,y1:0,x2:1,y2:0,stop:0 #24151c,stop:1 #440e1d);border:1px solid #6b2231;border-radius:18px}
+#campus QPushButton,#campus QComboBox,#campus QLineEdit {background:#202029;border:1px solid #35353f;border-radius:10px;padding:10px 14px;text-align:left}
+#campus QPushButton#primary {background:#d91235;border:1px solid #ff3d59;font-weight:600;text-align:center}
+#campus QPushButton#active {background:#401624;border:1px solid #a12844;color:#ff8797}
+#campus QPushButton:hover,#campus QPushButton:focus,#campus QLineEdit:focus {background:#361520;border:1px solid #ff425d}
+#campus QPushButton:disabled,#campus QPushButton#primary:disabled {background:#191921;border:1px solid #31313c;color:#a7a4b2}
+#campus QProgressBar {background:#35323b;border-radius:4px;border:0}
+#campus QProgressBar::chunk {background:#ff3354;border-radius:4px}
+#campus QListWidget,#campus QTreeWidget {background:#14141a;border:1px solid #33323d;border-radius:10px;padding:4px}
+#campus QListWidget::item {padding:10px;border-radius:6px}
+#campus QListWidget::item:selected,#campus QTreeWidget::item:selected {background:#57172a;color:white}
+#campus QHeaderView::section {background:#282832;padding:8px}
+#campus QScrollArea {border:none}
+#campus QCheckBox::indicator {width:16px;height:16px;background:#25252a;border:1px solid #888;border-radius:4px}
+#campus QCheckBox::indicator:checked {background:#ef2646}

@@ -1,0 +1,6 @@
+1920 × 1080|Desktop
+en-GB|en
+Europe/London|UTC
+Demo OS 7.3|Desktop OS
+Allowed|Blocked
+aaaaaaa|example123|piano-cabin-leaf-trail|123456|h7!T9@b4qL2z|abc123

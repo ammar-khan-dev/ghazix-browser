@@ -1,0 +1,8 @@
+{
+  "version": "0.3.0",
+  "license": "CC0-1.0",
+  "source": "Original GhaziX hostname selections, v0.3.0",
+  "scope": "HTTP(S) and WebSocket subresources. Exact target or DNS subdomain, longest match first, tracker wins ties. Skip same host, missing first party, exact first-party exceptions, main frames and downloads. No cosmetic or path rules.",
+  "ads": ["doubleclick.net","googlesyndication.com","googleadservices.com","adnxs.com","adsrvr.org","adservice.google.com","amazon-adsystem.com","rubiconproject.com","pubmatic.com","openx.net","ads.yahoo.com","ads.linkedin.com"],
+  "trackers": ["google-analytics.com","analytics.google.com","pixel.facebook.com","bat.bing.com","analytics.twitter.com","analytics.tiktok.com","hotjar.com","clarity.ms","api.segment.io","api.mixpanel.com","tracking.adobe.com","stats.g.doubleclick.net","px.ads.linkedin.com"]
+}

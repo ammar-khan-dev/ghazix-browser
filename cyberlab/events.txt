@@ -1,0 +1,8 @@
+2026-02-10 08:10|Access|Library opened|Library khuli|Scheduled opening|Muqarrar waqt
+2026-02-10 09:00|Files|Roster saved|List save hui|Compare the next copy with this source|Agli copy ko asal se milayein
+2026-02-10 09:10|Files|Roster copied|List copy hui|Check the recorded digest|Digest dekhein
+2026-02-10 16:00|Access|Room closed|Kamra band hua|End of normal hours|Aam waqt khatam
+2026-02-11 02:15|Review|Unscheduled edit|Be waqt tabdeeli|Outside normal hours. Check maintenance records before deciding.|Waqt se bahar hai. Faislay se pehle maintenance dekhein.
+2026-02-11 08:00|Access|Library opened|Library khuli|Normal hours resume|Aam waqt shuru
+2026-02-11 08:20|Review|Archive mismatch|Archive alag hai|Preserve both copies. A difference does not identify a person.|Dono copies bachayein. Farq se shakhs ka pata nahi chalta.
+2026-02-11 09:15|Files|Report filed|Report jama hui|Keep observations separate from assumptions|Saboot aur andaza alag rakhein

@@ -1,0 +1,15 @@
+Parcel desk|Aster SMS demands a fee in five minutes.|Aster SMS paanch minute mein fee mangta hai.|Urgency cue
+Campus mail|The known Atlas address is replaced with at1as.example.|Atlas ki jagah at1as.example likha hai.|Lookalike domain
+Invoice|An unexpected Luma bill ends in .pdf.exe.|Luma ka anjaan bill .pdf.exe par khatam hai.|Suspicious attachment
+Calculator|A simple SumKit asks for camera access.|SumKit calculator camera mangta hai.|Least privilege
+Help desk|A voice caller requests your one-time code.|Caller aik dafa wala code mangta hai.|Vishing
+Prize|A text message offers a fake Orbit prize link.|SMS par jhoota Orbit inaam link aya.|Smishing
+Office|Someone claims to be your tutor but uses an unknown personal account.|Teacher ban kar anjaan account se baat ki gayi.|Impersonation
+Warning|A fake security banner asks you to send a password to fix a warning.|Jhooti warning password bhejne ko kehti hai.|Phishing
+Transfer|A payment reminder says act now or lose enrollment today.|Aaj hi payment ka dabao warna admission khatam.|Urgency cue
+Newsletter|A newsletter requests access to contacts unrelated to delivery.|Newsletter be wajah contacts mangta hai.|Least privilege
+Library|A message spells the portal b00ks.example instead of books.example.|Portal books.example ki jagah b00ks.example hai.|Lookalike domain
+Photo|An unknown club sends an unexpected photo.scr file.|Anjaan club photo.scr bhejta hai.|Suspicious attachment
+Support|An urgent call asks for private recovery details.|Jaldi wali call recovery ka raaz mangti hai.|Vishing
+Notice|A copied warning page requests a secret to cancel a fake account suspension.|Jhoota warning page account bachane ke liye raaz mangta hai.|Phishing
+Audit|A stranger pressures staff to ignore the normal approval process.|Ajnabi staff ko manzoori ka usool chhorne par majboor karta hai.|Social engineering

@@ -1,0 +1,112 @@
+#Networking
+Client|Software that requests a service|Service mangne wala program|A reader app requests a chapter|Reader app aik sabaq mangti hai
+Server|System that provides a service to clients|Clients ko service dene wala nizaam|A library host sends a chapter|Library ka host sabaq bhejta hai
+Router|Device that forwards packets between networks|Networks ke darmiyan packet bhejta hai|Home traffic leaves for the campus network|Ghar se data campus network ko jata hai
+Packet|Unit of data sent across a network|Network par jane wala data ka hissa|A photo travels in many small units|Tasveer chhotay hisson mein jati hai
+IP address|Numeric network address for an interface|Network interface ka adadi pata|A test host uses 192.0.2.8|Test host ka pata 192.0.2.8 hai
+Port|Number selecting a transport service endpoint|Service ka raasta chunnay wala number|A secure web service listens on 443|Web service 443 par sunti hai
+DNS|Distributed system for looking up records by name|Naam se record dhoondne ka nizaam|notes.example maps to a sample address|notes.example se misaali pata milta hai
+Recursive resolver|Service that follows DNS referrals for a client|Client ki taraf se DNS jawab dhoondta hai|A campus service asks other name servers|Campus service doosre name servers se poochti hai
+Authoritative server|DNS source responsible for records in a zone|Zone ke asal DNS records rakhta hai|The zone owner publishes the final answer|Zone ka zimmedar aakhri jawab deta hai
+TTL|Limit on how long a DNS answer can be reused|DNS jawab dobara istemal karne ki muddat|An answer expires after 300 seconds|Jawab 300 second baad purana ho jata hai
+Latency|Delay in delivering data|Data pohanchne mein lagne wala waqt|A message takes 40 ms to arrive|Paigham 40 ms mein pohanchta hai
+Bandwidth|Data carrying capacity per unit time|Har second data le jane ki gunjaish|A link supports 50 megabits per second|Link ki gunjaish 50 megabit har second hai
+LAN|Network limited to a local area|Chhoti jagah ka maqami network|Lab computers share a room network|Lab ke computers aik maqami network par hain
+#Browser security
+Origin|Web boundary defined by scheme, host and port|Scheme, host aur port ki mushtarka pehchan|Changing the port changes this boundary|Port badalne se yeh had badalti hai
+Same-origin policy|Rule limiting access between distinct web origins|Do origins ka data alag rakhne ka usool|One site cannot freely read another tab’s data|Aik site doosri ka data azadi se nahi parh sakti
+Sandbox|Isolation limiting what a process can access|Program ke ikhtiyar ko mehdood rakhta hai|A renderer runs with restricted privileges|Renderer ko kam ikhtiyar milte hain
+Content-Security-Policy|Response policy restricting resource sources|Page ke liye manzoor sources muqarrar karti hai|Only same-site scripts are permitted|Sirf apni site ke scripts manzoor hain
+Mixed content|Insecure resources inside a secure page|HTTPS page mein HTTP se aya hua material|A secure page requests an HTTP image|Mehfooz page HTTP tasveer mangta hai
+Certificate|Signed document linking an identity to a public key|Pehchan ko public key se jorne wali sanad|The browser checks a host name against a signed document|Browser sanad par host ka naam dekhta hai
+Certificate authority|Entity that issues digital certificates|Digital sanad jaari karne wala idara|An issuer signs a site certificate|Idara site ki sanad par dastakhat karta hai
+HSTS|Policy requiring future HTTPS use for a host|Host par aainda HTTPS lazmi karta hai|A browser upgrades a later insecure visit|Browser agli HTTP visit ko HTTPS par le jata hai
+Site permission|Origin-specific decision about a protected capability|Kisi site ko khaas sahulat ki ijazat|A map asks to use location|Naqsha location ki ijazat mangta hai
+Pop-up|Additional window opened by a page|Page se khulne wali alag window|A receipt opens in another window|Raseed doosri window mein khulti hai
+Extension|Installable browser component adding features|Browser ki izafi sahulat wala hissa|A reading helper adds a toolbar button|Reading helper naya button lagata hai
+Security update|Release that repairs a security issue|Hifazati kami door karne wali nayi release|A browser patch fixes a reported defect|Browser patch aik kami door karta hai
+Permission revocation|Withdrawal of previously granted access|Di hui ijazat wapas lena|Camera access is removed in settings|Settings mein camera ki ijazat hata di
+#Privacy
+Cookie|Small piece of site state managed by the browser|Site ki chhoti maloomat jo browser rakhta hai|A store remembers a cart identifier|Dukaan cart ka number yaad rakhti hai
+Session cookie|Cookie without an explicit persistent lifetime|Aisi cookie jis ki mustaqil muddat nahi di gayi|A temporary cart sets no expiry|Aarzi cart ki expiry nahi rakhi
+Persistent cookie|Cookie with an expiry or maximum age|Muqarrar muddat wali cookie|A theme choice lasts a week|Theme saat din yaad rehti hai
+Third-party cookie|Cookie used in a cross-site context|Doosri site ke context mein chalne wali cookie|An embedded video host receives its cookie|Bahari video host ko apni cookie milti hai
+HttpOnly|Attribute preventing script access to a cookie|Script ko cookie parhne se rokta hai|Page JavaScript cannot read the marked value|Page ka script yeh value nahi parh sakta
+Secure attribute|Cookie flag restricting transmission to secure channels|Cookie ko mehfooz rabtay tak rakhta hai|An ordinary remote HTTP request omits the cookie|Door ki HTTP request mein cookie nahi jati
+SameSite|Attribute controlling cross-site cookie inclusion|Doosri site se request par cookie ka usool|Strict limits cross-site inclusion|Strict mein cross-site cookie rukti hai
+Tracker|Component observing interactions over time|Waqt ke sath harkat record karne wala hissa|A pixel records visits across stores|Pixel mukhtalif dukaanon ki visits ginta hai
+Data minimization|Collecting only information needed for a purpose|Sirf zaroori maloomat lena|A calculator needs no contact list|Calculator ko contacts nahi chahiye
+Consent|Informed voluntary agreement for a stated use|Samajh kar apni marzi se ijazat dena|A student opts in to analytics|Student apni marzi se analytics chunta hai
+Retention period|Duration for which stored data is kept|Data sambhal kar rakhne ka arsa|Reports are deleted after 30 days|Reports 30 din baad hata di jati hain
+Private browsing|Mode limiting local browsing persistence|Local browsing record kam rakhne ka mode|A separate temporary session discards site state on close|Aarzi session band ho kar site data chhor deta hai
+Metadata|Information describing other data|Data ke bare mein maloomat|A photo includes a capture date|Tasveer mein tareekh bhi hoti hai
+#Authentication
+Authentication|Checking a claimed identity|Pehchan ki tasdeeq|A student proves account ownership|Student account ki milkiyat sabit karta hai
+Authorization|Deciding what a verified identity may do|Kaam karne ka ikhtiyar tay karna|Only tutors can publish grades|Sirf teacher marks jari karte hain
+Password|Secret text used to prove identity|Pehchan ke liye khufia matn|A login asks for a memorized secret|Login yaad rakha raaz mangta hai
+Passphrase|Long secret composed of words|Alfaaz se bana lamba raaz|Several unrelated words form one secret|Kai alag alfaaz aik raaz banate hain
+Password manager|Tool storing and retrieving protected logins|Logins ko mehfooz rakhne ki app|A vault fills the role of a login library|Vault logins ki library ka kaam karta hai
+Password reuse|Using the same secret for different accounts|Aik raaz kai accounts par rakhna|Mail and a game share a password|Mail aur game ka password aik hai
+MFA|Verification using different categories of factors|Mukhtalif qisam ke saboot se tasdeeq|A password plus a hardware key is required|Password aur hardware key dono chahiye
+One-time code|Code intended for a single successful use|Sirf aik dafa chalne wala code|A sign-in number becomes invalid after use|Sign-in number aik istemal ke baad khatam
+Recovery code|Backup secret for regaining account access|Account wapas paane ka izafi raaz|An offline code helps after losing a device|Device gum ho to offline code madad deta hai
+Passkey|Public-key sign-in credential bound to a service|Service se juri public-key login sahulat|A device signs a login challenge for its site|Device apni site ki login darkhwast sign karta hai
+Biometric factor|Verification using a physical characteristic|Jismani nishani se tasdeeq|A phone checks a fingerprint|Phone ungli ka nishan dekhta hai
+Session timeout|Automatic end of a session after a time limit|Waqt poora hone par session band|A portal signs out after inactivity|Kaam rukne par portal logout karta hai
+Least privilege|Giving only the access necessary for a task|Kaam jitna hi ikhtiyar dena|A reader gets view access only|Reader ko sirf dekhne ki ijazat hai
+#Data protection
+Confidentiality|Restricting data disclosure to approved readers|Sirf manzoor log data parh saken|Only a clinic team sees patient notes|Sirf clinic team notes dekhti hai
+Integrity|Preserving data against unintended changes|Ghair matloob tabdeeli se bachao|A submitted report remains unchanged|Jama report jaisi thi waisi rahi
+Availability|Keeping services usable when needed|Zaroorat par service milna|A spare server keeps lessons online|Doosra server sabaq chalu rakhta hai
+Encryption|Transforming readable information into protected ciphertext|Data ko key se chhupana|A vault protects its contents before saving|Vault save karne se pehle data chhupata hai
+Decryption|Recovering readable data with the right key|Sahi key se data wapas parhna|An authorized reader opens a protected note|Manzoor reader mehfooz note kholta hai
+Plaintext|Readable input before encryption|Encryption se pehle asal matn|A note is visible in the editor|Editor mein note nazar aata hai
+Ciphertext|Protected output produced by encryption|Encryption ke baad badla hua data|A saved encrypted note looks unreadable|Mehfooz note ki file parhi nahi jati
+Salt|Public per-record value used in password derivation|Password se key banate waqt alag izafi value|Two vaults start with different random values|Do vaults alag random values se shuru hote hain
+Backup|Separate copy kept for recovery|Wapsi ke liye alag naqal|A spare encrypted archive is stored offline|Izafi archive offline rakha hai
+Restore|Returning saved data from a backup|Backup se data wapas lana|An archived folder is recovered|Purana folder wapas milta hai
+Redaction|Removing sensitive parts before release|Share karne se pehle raaz hatana|A report hides student numbers permanently|Report se student numbers hata diye
+Data at rest|Information held in storage|Storage mein rakha hua data|A database sits on disk|Database disk par hai
+Data in transit|Information moving between systems|Do systems ke darmiyan jata data|A file travels to a server|File server ko ja rahi hai
+#Internet protocols
+HTTP|Web protocol for requests and responses|Web par sawal jawab ka protocol|A client requests a page and receives a status|Client page mangta hai aur status milta hai
+HTTPS|HTTP carried over a TLS-protected connection|TLS ke andar mehfooz HTTP|A browser sends web traffic through TLS|Browser TLS mein web data bhejta hai
+TLS|Protocol securing communication between peers|Rabtay ko mehfooz banane ka protocol|A handshake establishes protected traffic|Handshake se mehfooz rabta banta hai
+GET|HTTP method for retrieving a representation|Resource hasil karne ki request|A reader fetches a public lesson|Reader aam sabaq mangta hai
+POST|HTTP method asking a resource to process submitted data|Data par kaam karne ki request|A form submits quiz answers|Form jawabat jama karta hai
+200 OK|HTTP status signaling successful processing|Request kamyab hui|A requested page arrives normally|Page theek mil gaya
+301 Moved Permanently|Status indicating a permanent new location|Naya mustaqil pata milta hai|A guide moves to a permanent new path|Guide ka pata hamesha ke liye badla
+403 Forbidden|Status for an understood but refused request|Server ne samjha magar ijazat nahi di|A restricted report is refused|Mehdood report ki ijazat nahi mili
+404 Not Found|Status when the requested resource is not found|Manga hua resource nahi mila|A missing lesson has no current page|Purana sabaq maujood nahi
+500 Internal Server Error|Status for an unexpected server failure|Server ke andar achanak masla|A page fails during server processing|Server par page banate waqt masla hua
+Content-Type|Header declaring a message body’s media type|Body ki qisam batane wala header|A reply identifies a PNG image|Jawab PNG tasveer batata hai
+Cache-Control|Header directing cache behavior|Cache rakhne ke usool batata hai|A response specifies no-store|Jawab mein no-store hai
+Set-Cookie|Response header asking a browser to store a cookie|Browser se cookie rakhne ko kehta hai|A server sets a language preference|Server zaban ki pasand bhejta hai
+#Digital forensics
+Evidence|Material relevant to an investigation|Tehqeeq mein kaam aane wala saboot|An incident report includes a saved message|Report mein mehfooz paigham hai
+Chain of custody|Record of evidence handling and transfers|Saboot kis ke paas raha us ka record|A handover lists sender and receiver|Hawalay mein dono naam likhe hain
+Timestamp|Recorded date and time of an event|Waqeay ki tareekh aur waqt|A save event shows 09:15 UTC|Save ka waqt 09:15 UTC hai
+Timeline|Events arranged by time|Waqt ke hisaab se waqiat|A save is listed before a copy|Save ko copy se pehle likha
+Checksum|Computed value for comparing data consistency|Data milane ke liye nikali value|A copied file is compared to a trusted digest|Copy ko asal digest se milaya
+Forensic image|Detailed copy of storage made for examination|Jaiza lene ke liye storage ki naqal|An examiner studies a disk copy|Muaina karne wala disk ki naqal dekhta hai
+Write blocker|Control preventing changes to original media|Asal media par likhai rokta hai|A source disk is read without writes|Disk ko baghair likhe parha
+Log entry|Single recorded event in a log|Log mein aik waqea|One line records a file opening|Aik line file khulna dikhati hai
+Audit trail|History of actions supporting accountability|Kaam ka hisaab rakhne wala record|A revision list identifies each editor|Tabdeeli ki list editor batati hai
+Anomaly|Observation differing from the expected pattern|Mamool se hat kar baat|A classroom file changes at midnight|Class file aadhi raat ko badli
+False positive|Benign event incorrectly flagged as harmful|Theek waqea ghalti se khatra samjha|A planned update triggers an alert|Tay shuda update par alert aya
+Preservation|Keeping evidence intact for later review|Saboot ko asal halat mein bachana|An original is sealed before analysis|Jaizay se pehle asal seal kiya
+Corroboration|Checking a finding against independent evidence|Doosre saboot se baat ki tasdeeq|A receipt supports a recorded time|Raseed se waqt ki tasdeeq hui
+#Awareness
+Phishing|Deceptive communication seeking sensitive actions|Dhoke se khufia kaam karwana|A fake portal message requests login details|Jhoota portal login mangta hai
+Smishing|Phishing delivered by text message|SMS par dhoka|A bogus parcel SMS demands a fee|Jhoota parcel SMS fee mangta hai
+Vishing|Phishing conducted through voice calls|Call par dhoka|A caller asks for a private code|Caller khufia code mangta hai
+Impersonation|Pretending to be a trusted person or organization|Kisi bharosay walay ki naqal|A stranger claims to be the dean|Ajnabi dean ban kar aya
+Social engineering|Manipulating people to bypass normal safeguards|Insaan ko behka kar usool turwana|A stranger pressures staff to skip checks|Ajnabi staff se jaanch chhorne ko kehta hai
+Urgency cue|Time pressure used to discourage careful review|Jaldi ka dabao taa ke soch na saken|A notice demands payment within seconds|Notice chand second mein paisay mangta hai
+Independent verification|Confirming a claim through a separate trusted channel|Alag bharosemand raastay se jaanch|A student calls the published office number|Student daftar ke maloom number par call karta hai
+Suspicious attachment|Unexpected file needing review before opening|Anjaan file jo pehle jaanch mangti hai|An unsolicited invoice has two extensions|Anjaan bill ki do extensions hain
+Lookalike domain|Address resembling a familiar name through small changes|Milta julta magar badla hua domain|A zero replaces a letter in a school address|School ke naam mein harf ki jagah zero hai
+Shoulder surfing|Viewing private information over someone’s shoulder|Peechay se screen par raaz dekhna|A bystander watches a PIN entry|Paas wala PIN dekh raha hai
+Screen lock|Control hiding an unattended device interface|Device chhorne par screen band karna|A student locks a laptop before leaving|Student jane se pehle laptop lock karta hai
+Incident reporting|Notifying responsible staff of a suspected issue|Maslay ki ittila zimmedar team ko dena|A suspicious message goes to campus support|Mashkook paigham support ko diya
+Security awareness|Recognizing risks and choosing protective actions|Khatra pehchan kar sahi qadam uthana|A class practices safe message review|Class paigham jaanchna seekhti hai

@@ -1,0 +1,17 @@
+PySide6==6.12.1
+pytest==9.2.0
+PyNaCl==1.6.2
+zxcvbn==4.5.0
+psutil==7.2.2
+zxing-cpp==3.2.2
+Pillow==13.0.0
+cffi==2.1.1
+pycparser==3.12
+pywin32==312; sys_platform == "win32"
+
+# Day 7 reuses PySide6 (QtTextToSpeech), psutil and zxing-cpp. No additional packages.
+
+# 0.8.0 uses existing Windows DPAPI and Qt components. Keep pytest out of production distribution.
+
+PyJWT[crypto]==2.15.1
+cryptography==51.0.1

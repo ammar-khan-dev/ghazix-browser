@@ -1,0 +1,10 @@
+VSVersionInfo(ffi=FixedFileInfo(filevers=(1,0,0,6),prodvers=(1,0,0,6),mask=63,flags=0,OS=0x40004,fileType=1,subtype=0,date=(0,0)),kids=[
+ StringFileInfo([StringTable('040904B0',[
+ StringStruct('CompanyName','Muhammad Ammar Khan'),
+ StringStruct('FileDescription','GhaziX Browser'),
+ StringStruct('FileVersion','1.0.0'),
+ StringStruct('InternalName','GhaziX'),
+ StringStruct('OriginalFilename','GhaziX.exe'),
+ StringStruct('ProductName','GhaziX Browser'),
+ StringStruct('ProductVersion','1.0.0')])]),
+ VarFileInfo([VarStruct('Translation',[1033,1200])])])

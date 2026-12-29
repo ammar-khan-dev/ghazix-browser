@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+build/
+dist/
+dist-final/
+release/
+release-final/
+release-rc5/
+*.db
+*.sqlite
+*.sqlite3
+google_oauth.json
+google-desktop.json
+client_secret*.json
+.env
